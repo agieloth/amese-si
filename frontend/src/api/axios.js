@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:8080/api',
+  baseURL: 'https://TON_URL_RAILWAY.up.railway.app/api',
 });
 
 // Ajoute automatiquement le token JWT à chaque requête
