@@ -1,0 +1,20 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: amese-si
+
+app:
+  jwt:
+    secret: "YW1lc2Utc3VwZXItc2VjcmV0LWtleS1jaGFuZ2UtdGhpcy1pbi1wcm9kdWN0aW9uLW1pbmltdW0tMjU2LWJpdHM="
+    expiration: 86400000  # 24h en ms
+
+
+
+# Pour utiliser token après
+# {
+#     "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbkBhbWVzZS5tYSIsInJvbGUiOiJBRE1JTklTVFJBVEVVUiIsImlhdCI6MTc3MjE4OTAwNSwiZXhwIjoxNzcyMjc1NDA1fQ.PdyUYfesRWkQjpIAnx3apzbhVvkhDGd56qy8n4yVq8-Z2nikKzEpWKp6oGb0yOlUd5O68STIRMvSb6Q3fohJ2Q",
+#     "email": "admin@amese.ma",
+#     "fullName": "Admin AMESE",
+#     "role": "ADMINISTRATEUR"
+# }
