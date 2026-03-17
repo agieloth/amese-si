@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://TON_URL_RAILWAY.up.railway.app/api',
+  baseURL: 'https://amese-si-production.up.railway.app',
 });
 
 // Ajoute automatiquement le token JWT à chaque requête

@@ -63,7 +63,7 @@ public class SecurityConfig {
         config.setAllowedHeaders(List.of("*"));
         config.setAllowedOriginPatterns(List.of(
             "http://localhost:5173",
-            "https://amese-si.vercel.app"
+            "https://amese-1wx3yd7eq-agieloths-projects.vercel.app"
         ));
         config.setAllowCredentials(true);
 
