@@ -31,3 +31,24 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Maven
+target/
+*.class
+
+# Spring Boot
+*.jar
+*.war
+
+# Environment
+application-dev.yml
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
