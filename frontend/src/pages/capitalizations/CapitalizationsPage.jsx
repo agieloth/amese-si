@@ -154,7 +154,7 @@ const CapitalizationsPage = () => {
             ) : (
                 <Grid container spacing={3}>
                     {capitalizations.map((item) => (
-                        <Grid item xs={12} md={6} key={item.id}>
+                        <Grid size={12} md={6} key={item.id}>
                             <Card sx={{ height: '100%', position: 'relative' }}>
                                 <CardContent sx={{ p: 3 }}>
                                     {/* Header */}

@@ -8,7 +8,7 @@ import {
 import EditIcon from '@mui/icons-material/Edit';
 import DeleteIcon from '@mui/icons-material/Delete';
 import PersonAddIcon from '@mui/icons-material/PersonAdd';
-import api from '../../api/axios';
+import api, { getErrorMessage } from '../../api/axios';
 import { useAuth } from '../../context/AuthContext.jsx';
 import ConfirmDialog from '../../components/ui/ConfirmDialog';
 import useConfirm from '../../hooks/useConfirm';
@@ -114,8 +114,8 @@ const MembersPage = () => {
                         filiere: '', grade: 'P0', role: 'ANALYSTE'
                     });
                     fetchMembers();
-                } catch {
-                    setError('Erreur lors de la création du membre');
+                } catch (err) {
+                    setError(getErrorMessage(err, 'Erreur lors de la création du membre'));
                 }
             }
         });

@@ -78,7 +78,7 @@ const DashboardPage = () => {
 
       {/* Cartes statistiques */}
       <Grid container spacing={3} mb={4}>
-        <Grid item xs={12} sm={6} md={3}>
+        <Grid size={{ xs: 12, sm: 6, md: 3 }}>
           <StatCard
             title="Total Projets"
             value={projectStats?.totalProjects ?? 0}

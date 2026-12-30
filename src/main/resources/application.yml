@@ -1,20 +1,31 @@
+# Configuration locale. Les secrets sont lus dans le fichier .env.
+# En production, application-prod.yml remplace ces valeurs.
 spring:
-  profiles:
-    active: dev
   application:
     name: amese-si
+  config:
+    import: optional:file:.env[.properties]
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/amese_db}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:}
+  jpa:
+    open-in-view: true
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8080
 
 app:
   jwt:
-    secret: "YW1lc2Utc3VwZXItc2VjcmV0LWtleS1jaGFuZ2UtdGhpcy1pbi1wcm9kdWN0aW9uLW1pbmltdW0tMjU2LWJpdHM="
-    expiration: 86400000  # 24h en ms
-
-
-
-# Pour utiliser token après
-# {
-#     "token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbkBhbWVzZS5tYSIsInJvbGUiOiJBRE1JTklTVFJBVEVVUiIsImlhdCI6MTc3MjE4OTAwNSwiZXhwIjoxNzcyMjc1NDA1fQ.PdyUYfesRWkQjpIAnx3apzbhVvkhDGd56qy8n4yVq8-Z2nikKzEpWKp6oGb0yOlUd5O68STIRMvSb6Q3fohJ2Q",
-#     "email": "admin@amese.ma",
-#     "fullName": "Admin AMESE",
-#     "role": "ADMINISTRATEUR"
-# }
+    # Clé réservée au développement local, remplacée en production
+    secret: ZGV2LW9ubHktYW1lc2Utc2ktbG9jYWwta2V5LW5ldmVyLXVzZS1pdC1pbi1wcm9kdWN0aW9uLTAxMjM0NTY3ODk=
+    expiration: 86400000 # 24 h
+  cors:
+    allowed-origins: http://localhost:5173
+  admin:
+    email: ${APP_ADMIN_EMAIL:}
+    password: ${APP_ADMIN_PASSWORD:}
+    full-name: ${APP_ADMIN_FULL_NAME:Administrateur}

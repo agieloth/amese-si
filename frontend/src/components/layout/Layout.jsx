@@ -281,7 +281,7 @@ const Layout = () => {
       <Box component="main" sx={{
         flexGrow: 1, p: 3,
         mt: '64px',
-        ml: `${DRAWER_WIDTH}px`,
+        minWidth: 0,
         minHeight: 'calc(100vh - 64px)',
         animation: 'fadeIn 0.4s ease',
       }}>

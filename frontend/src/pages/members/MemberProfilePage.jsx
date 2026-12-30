@@ -219,7 +219,7 @@ const MemberProfilePage = () => {
           <Grid container spacing={3}>
 
             {/* Informations personnelles */}
-            <Grid item xs={12} md={6}>
+            <Grid size={{ xs: 12, md: 6 }}>
               <Card sx={{ height: '100%', border: '1px solid #f0f4ff' }}>
                 <CardContent sx={{ p: 3 }}>
                   <Typography sx={{
@@ -262,7 +262,7 @@ const MemberProfilePage = () => {
             </Grid>
 
             {/* Score 360° */}
-            <Grid item xs={12} md={6}>
+            <Grid size={{ xs: 12, md: 6 }}>
               <Card sx={{ height: '100%', border: '1px solid #f0f4ff' }}>
                 <CardContent sx={{ p: 3 }}>
                   <Typography sx={{
@@ -325,7 +325,7 @@ const MemberProfilePage = () => {
             </Grid>
 
             {/* Compétences */}
-            <Grid item xs={12} md={6}>
+            <Grid size={{ xs: 12, md: 6 }}>
               <Card sx={{ border: '1px solid #f0f4ff' }}>
                 <CardContent sx={{ p: 3 }}>
                   <Typography sx={{
@@ -376,7 +376,7 @@ const MemberProfilePage = () => {
             </Grid>
 
             {/* Objectifs */}
-            <Grid item xs={12} md={6}>
+            <Grid size={{ xs: 12, md: 6 }}>
               <Card sx={{ border: '1px solid #f0f4ff', height: '100%' }}>
                 <CardContent sx={{ p: 3 }}>
                   <Typography sx={{

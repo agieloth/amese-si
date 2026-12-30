@@ -4,7 +4,6 @@ import { AuthProvider } from './context/AuthContext';
 import PrivateRoute from './routes/PrivateRoute';
 
 // Pages
-// import RegisterPage from './pages/auth/RegisterPage';
 import LoginPage from './pages/auth/LoginPage';
 import DashboardPage from './pages/dashboard/DashboardPage';
 import MembersPage from './pages/members/MembersPage';
@@ -23,7 +22,6 @@ function App() {
     <AuthProvider>
       <BrowserRouter>
         <Routes>
-          {/* <Route path="/register" element={<RegisterPage />} /> */}
           <Route path="/login" element={<LoginPage />} />
           <Route path="/" element={
             <PrivateRoute>
@@ -40,6 +38,7 @@ function App() {
             <Route path="capitalizations" element={<CapitalizationsPage />} />
             <Route path="members/:id" element={<MemberProfilePage />} />
           </Route>
+          <Route path="*" element={<Navigate to="/dashboard" replace />} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>
